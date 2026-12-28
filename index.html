@@ -219,27 +219,21 @@ footer {
 }
 
 @media(max-width: 850px) {
-
     .menu {
         grid-template-columns: repeat(3, 1fr);
     }
-
 }
 
 @media(max-width: 650px) {
-
     .menu {
         grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
 @media(max-width: 360px) {
-
     .menu {
         grid-template-columns: 1fr;
     }
-
 }
 
 </style>
@@ -265,19 +259,23 @@ footer {
 
     <form id="formLogin">
 
-        <input type="email"
-               id="email"
-               placeholder="E-mail"
-               aria-label="E-mail"
-               autocomplete="username"
-               required>
+        <input
+            type="email"
+            id="email"
+            placeholder="E-mail"
+            aria-label="E-mail"
+            autocomplete="username"
+            required
+        >
 
-        <input type="password"
-               id="senha"
-               placeholder="Senha"
-               aria-label="Senha"
-               autocomplete="current-password"
-               required>
+        <input
+            type="password"
+            id="senha"
+            placeholder="Senha"
+            aria-label="Senha"
+            autocomplete="current-password"
+            required
+        >
 
         <button type="submit" class="principal">
             ENTRAR
@@ -307,11 +305,13 @@ footer {
 
     <form id="formRecuperacao">
 
-        <input type="email"
-               id="emailRecuperacao"
-               placeholder="E-mail cadastrado"
-               aria-label="E-mail cadastrado"
-               required>
+        <input
+            type="email"
+            id="emailRecuperacao"
+            placeholder="E-mail cadastrado"
+            aria-label="E-mail cadastrado"
+            required
+        >
 
         <button type="submit" class="principal">
             ENVIAR LINK DE RECUPERAÇÃO
@@ -341,27 +341,33 @@ footer {
 
     <form id="formAlteracao">
 
-        <input type="password"
-               id="senhaAtual"
-               placeholder="Senha atual"
-               aria-label="Senha atual"
-               autocomplete="current-password">
+        <input
+            type="password"
+            id="senhaAtual"
+            placeholder="Senha atual"
+            aria-label="Senha atual"
+            autocomplete="current-password"
+        >
 
-        <input type="password"
-               id="novaSenha"
-               placeholder="Nova senha"
-               aria-label="Nova senha"
-               autocomplete="new-password"
-               minlength="12"
-               required>
+        <input
+            type="password"
+            id="novaSenha"
+            placeholder="Nova senha"
+            aria-label="Nova senha"
+            autocomplete="new-password"
+            minlength="12"
+            required
+        >
 
-        <input type="password"
-               id="confirmarSenha"
-               placeholder="Confirme a nova senha"
-               aria-label="Confirme a nova senha"
-               autocomplete="new-password"
-               minlength="12"
-               required>
+        <input
+            type="password"
+            id="confirmarSenha"
+            placeholder="Confirme a nova senha"
+            aria-label="Confirme a nova senha"
+            autocomplete="new-password"
+            minlength="12"
+            required
+        >
 
         <button type="submit" class="principal">
             ALTERAR SENHA
@@ -380,7 +386,7 @@ footer {
 
 </section>
 
-<!-- MENU PRINCIPAL -->
+<!-- PAINEL PRINCIPAL -->
 
 <main id="painel" class="container oculto">
 
@@ -415,91 +421,71 @@ footer {
         <a href="livros.html"
            class="card"
            style="--cor:#2563eb">
-
             <div class="icone">📚</div>
             <h2>LIVROS</h2>
-
         </a>
 
         <a href="estudantes.html"
            class="card"
            style="--cor:#16a34a">
-
             <div class="icone">🎓</div>
             <h2>ESTUDANTES</h2>
-
         </a>
 
         <a href="professores.html"
            class="card"
            style="--cor:#9333ea">
-
             <div class="icone">👨‍🏫</div>
             <h2>PROFESSORES</h2>
-
         </a>
 
         <a href="emprestimos.html"
            class="card"
            style="--cor:#ea580c">
-
             <div class="icone">📤</div>
             <h2>EMPRÉSTIMOS</h2>
-
         </a>
 
         <a href="devolucoes.html"
            class="card"
            style="--cor:#0891b2">
-
             <div class="icone">📥</div>
             <h2>DEVOLUÇÕES</h2>
-
         </a>
 
         <a href="acervo.html"
            class="card"
            style="--cor:#db2777">
-
             <div class="icone">📦</div>
             <h2>ACERVO</h2>
-
         </a>
 
         <a href="consultas.html"
            class="card"
            style="--cor:#0d9488">
-
             <div class="icone">🔎</div>
             <h2>CONSULTAS</h2>
-
         </a>
 
         <a href="relatorios.html"
            class="card"
            style="--cor:#ca8a04">
-
             <div class="icone">📊</div>
             <h2>RELATÓRIOS</h2>
-
         </a>
 
         <a href="pendencias.html"
            class="card"
            style="--cor:#dc2626">
-
             <div class="icone">⏰</div>
             <h2>PENDÊNCIAS</h2>
-
         </a>
 
         <a href="etiquetas.html"
            class="card"
            style="--cor:#4f46e5">
-
             <div class="icone">🏷️</div>
             <h2>ETIQUETAS</h2>
-
         </a>
 
         <!-- EXCLUSIVO DO ADMINISTRADOR -->
@@ -508,20 +494,16 @@ footer {
            id="menuUsuarios"
            class="card oculto"
            style="--cor:#475569">
-
             <div class="icone">👥</div>
             <h2>USUÁRIOS</h2>
-
         </a>
 
         <a href="configuracoes.html"
            id="menuConfiguracoes"
            class="card oculto"
            style="--cor:#64748b">
-
             <div class="icone">⚙️</div>
             <h2>CONFIGURAÇÕES</h2>
-
         </a>
 
     </div>
@@ -537,14 +519,14 @@ footer {
 <script>
 
 // ==========================================
-// CONFIGURAÇÃO DO SUPABASE
+// CONEXÃO COM SUPABASE DA BIBLIOTECA
 // ==========================================
 
 const SUPABASE_URL =
-    "COLE_AQUI_A_URL_DO_NOVO_PROJETO";
+    "https://fzvprdgpekaqogrcmxkw.supabase.co";
 
 const SUPABASE_KEY =
-    "COLE_AQUI_A_CHAVE_PUBLICA";
+    "sb_publishable_Id_WhZ_D-nCmVNWofkIe_g_iIGQWUCa";
 
 const SITE_URL =
     "https://biblioteca-sj.github.io/";
@@ -600,7 +582,7 @@ $("formLogin").addEventListener(
 
             mensagem(
                 "mensagemLogin",
-                "Supabase ainda não configurado."
+                "Falha na inicialização do Supabase."
             );
 
             return;
@@ -618,6 +600,7 @@ $("formLogin").addEventListener(
                 await banco.auth.signInWithPassword({
 
                     email: $("email").value.trim(),
+
                     password: $("senha").value
 
                 });
@@ -649,6 +632,7 @@ $("formLogin").addEventListener(
         } finally {
 
             botao.disabled = false;
+
             botao.textContent = "ENTRAR";
 
         }
@@ -704,7 +688,7 @@ $("formRecuperacao").addEventListener(
 
             mensagem(
                 "mensagemRecuperacao",
-                "Supabase ainda não configurado."
+                "Conexão indisponível."
             );
 
             return;
@@ -722,7 +706,9 @@ $("formRecuperacao").addEventListener(
 
                     $("emailRecuperacao").value.trim(),
 
-                    { redirectTo: SITE_URL }
+                    {
+                        redirectTo: SITE_URL
+                    }
 
                 );
 
@@ -843,6 +829,7 @@ $("formAlteracao").addEventListener(
                     await banco.auth.signInWithPassword({
 
                         email: usuarioAtual.email,
+
                         password: $("senhaAtual").value
 
                     });
@@ -862,7 +849,9 @@ $("formAlteracao").addEventListener(
 
             const { error } =
                 await banco.auth.updateUser({
+
                     password: nova
+
                 });
 
             if (error) throw error;
@@ -914,14 +903,18 @@ async function sair() {
 
     try {
 
-        const { error } = await banco.auth.signOut();
+        const { error } =
+            await banco.auth.signOut();
 
         if (error) throw error;
 
         usuarioAtual = null;
+
         modoRecuperacao = false;
 
         $("formLogin").reset();
+
+        $("formAlteracao").reset();
 
         mostrarTela("telaLogin");
 
@@ -938,30 +931,17 @@ async function sair() {
 }
 
 // ==========================================
-// VERIFICAR SESSÃO
+// INICIALIZAÇÃO E VERIFICAÇÃO DA SESSÃO
 // ==========================================
 
 async function iniciar() {
 
     try {
 
-        if (
-            !SUPABASE_URL.startsWith("https://") ||
-            SUPABASE_KEY.startsWith("COLE_")
-        ) {
-
-            mensagem(
-                "mensagemLogin",
-                "Aguardando configuração do Supabase."
-            );
-
-            return;
-
-        }
-
         banco = window.supabase.createClient(
 
             SUPABASE_URL,
+
             SUPABASE_KEY
 
         );
@@ -975,6 +955,7 @@ async function iniciar() {
                 ) {
 
                     modoRecuperacao = true;
+
                     usuarioAtual = sessao.user;
 
                     abrirAlteracao();
@@ -984,6 +965,7 @@ async function iniciar() {
                 if (evento === "SIGNED_OUT") {
 
                     usuarioAtual = null;
+
                     modoRecuperacao = false;
 
                     mostrarTela("telaLogin");
@@ -1028,7 +1010,7 @@ async function iniciar() {
 }
 
 // ==========================================
-// DATA E HORA
+// RELÓGIO
 // ==========================================
 
 function atualizarRelogio() {
@@ -1036,6 +1018,7 @@ function atualizarRelogio() {
     const agora = new Date();
 
     $("relogio").textContent =
+
         agora.toLocaleDateString("pt-BR", {
 
             weekday: "long",
@@ -1044,7 +1027,9 @@ function atualizarRelogio() {
             year: "numeric"
 
         }) +
+
         " | " +
+
         agora.toLocaleTimeString("pt-BR");
 
 }
@@ -1059,4 +1044,5 @@ iniciar();
 
 </body>
 </html>
+
 
